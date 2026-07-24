@@ -1,5 +1,4 @@
-[![Review Assignment Due Date](https://classroom.github.com/assets/deadline-readme-button-22041afd0340ce965d47ae6ef1cefeee28c7c493a6346c4f15d667ab976d596c.svg)](https://classroom.github.com/a/fkPXPkR0)
-# 02-2025-airports
+Airport Route Network Analysis
 
 **Задание 1**  
 **Данные**  
@@ -31,9 +30,4 @@
 - Если связь **двусторонняя** → отобразить **красной линией**.  
 Желательно использовать **геолинии**.  
 
----  
 
-### **Оценка заданий**  
- 
-- **Базовые задания:** (10 + 10 + 10) / 3 = **10 баллов**  
-- **Дополнительно** • Интерактивная карта геолинии на шарике • Развертывание (Streamlit/Gradio/веб-сервис) 
